@@ -7,8 +7,8 @@ public class EnglishAuthorsResourceBundle extends ListResourceBundle {
     @Override
     protected Object[][] getContents() {
         return new Object[][] {
-                { "university", "Lodz University of Technology" },
-                { "247026", "Oskar Kacprzak" },
+                { "university", "University of Manitoba" },
+                { "247026", "Panashe Chiwuyu" },
                 { "247027", "Wojciech Kapica" },
         };
 
